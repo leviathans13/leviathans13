@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Khairul Anam 👋
 
-<!--
-**leviathans13/leviathans13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mahasiswa D3 Teknik Informatika | Freelancer Full Stack Web Developer & Graphic Designer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tentang Saya
+
+Saya mahasiswa D3 Teknik Informatika yang juga aktif sebagai freelancer di bidang **Full Stack Web Development** dan **Desain Grafis**. Saya berfokus pada pembuatan aplikasi web modern dengan teknologi terbaru, serta membangun infrastruktur backend yang solid dan scalable.
+
+- **Spesialisasi:**  
+  - Frontend: React.js & Next.js (TypeScript)
+  - Backend: Express & Node.js
+  - Data Design Sistem
+  - Desain Grafis
+
+---
+
+## 🌟 Proyek Unggulan
+
+- [Arsana](https://github.com/leviathans13/Arsana)  
+  Platform digital dengan fitur canggih untuk kebutuhan komunitas.
+
+- [Semarak-Karanganyar](https://github.com/leviathans13/Semarak-Karanganyar)  
+  Website event komunitas dengan UI/UX interaktif.
+
+- [aljadidweb](https://github.com/leviathans13/aljadidweb)  
+  Sistem manajemen web untuk organisasi.
+
+---
+
+## 💡 Keahlian Utama
+
+- React & Next.js (TypeScript)
+- Express & Node.js
+- Data Design & System Architecture
+- Graphic Design  
+- Problem Solving & Kolaborasi Tim
+
+---
+
+## 🔗 Hubungi Saya
+
+- 📧 Email: [levia.anam13@gmail.com](mailto:levia.anam13@gmail.com)
+- 🌐 LinkedIn: [khairulanam13](https://www.linkedin.com/in/khairulanam13/)
+- 📷 Instagram: [@asix.kin](https://instagram.com/asix.kin)
+
+---
+
+> _“Kembangkan karya, ciptakan solusi!”_
+
+---
+
+![Arsana Project](https://github.com/leviathans13/Arsana/raw/main/public/cover.png)
