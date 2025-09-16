@@ -6,7 +6,9 @@
 
 ## 🚀 Tentang Saya
 
-Saya mahasiswa D3 Teknik Informatika yang juga aktif sebagai freelancer di bidang **Full Stack Web Development** dan **Desain Grafis**. Saya berfokus pada pembuatan aplikasi web modern dengan teknologi terbaru, serta membangun infrastruktur backend yang solid dan scalable.
+Saya mahasiswa D3 Teknik Informatika yang juga aktif sebagai freelancer di bidang **Full Stack Web Development** dan **Desain Grafis**. Akun GitHub ini didedikasikan sebagai akun **GitHub Student** selama masa kuliah, tempat saya membangun portofolio, berkolaborasi, dan mengembangkan skill teknologi.
+
+Saya berfokus pada pembuatan aplikasi web modern dengan teknologi terbaru, serta membangun infrastruktur backend yang solid dan scalable.
 
 - **Spesialisasi:**  
   - Frontend: React.js & Next.js (TypeScript)
